@@ -14,6 +14,7 @@ public class Main {
 
                 case 1: mostrarEstado();
                 break;
+                case 2: accionComer();
             }
     }
     while( res != 0 );
@@ -66,4 +67,17 @@ public class Main {
                                  " | |                       \n");
         }
     }
+
+
+    private static void accionComer(){
+
+        if (saciedad==10){
+            System.out.print("No tengo hambre");
+        }
+        else if (saciedad<10){
+            saciedad=Math.min(saciedad+5, 10) ;
+            diversion=diversion-1;
+        }
+    }
+
 }
