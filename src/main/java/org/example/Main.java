@@ -75,9 +75,13 @@ public class Main {
             System.out.print("No tengo hambre");
         }
         else if (saciedad<10){
-            saciedad=Math.min(saciedad+5, 10) ;
+            saciedad=Math.min(saciedad+3, 10) ;
             diversion=diversion-1;
+            mostrarEstado();
         }
     }
+
+
+
 
 }
