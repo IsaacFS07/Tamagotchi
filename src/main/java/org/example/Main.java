@@ -15,6 +15,9 @@ public class Main {
                 case 1: mostrarEstado();
                 break;
                 case 2: accionComer();
+                break;
+                case 3: accionJugar();
+                break;
             }
     }
     while( res != 0 );
@@ -82,6 +85,14 @@ public class Main {
     }
 
 
+    private static void accionJugar(){
 
+        if (diversion<10){
+            diversion=Math.min(diversion+3, 10);
+            saciedad=saciedad-1;
+            energia=energia-1;
+            mostrarEstado();
+        }else {System.out.print("Ahora no me apetece jugar");}
+    }
 
 }
