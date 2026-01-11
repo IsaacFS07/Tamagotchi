@@ -18,6 +18,8 @@ public class Main {
                 break;
                 case 3: accionJugar();
                 break;
+                case 4: accionDormir();
+                break;
             }
     }
     while( res != 0 );
@@ -93,6 +95,16 @@ public class Main {
             energia=energia-1;
             mostrarEstado();
         }else {System.out.print("Ahora no me apetece jugar");}
+    }
+
+    private static void accionDormir(){
+
+        if (energia<10){
+            energia=Math.min(energia+3, 10);
+            saciedad=saciedad-3;
+            diversion=diversion-2;
+            mostrarEstado();
+        }else {System.out.print("No tengo sueño");}
     }
 
 }
