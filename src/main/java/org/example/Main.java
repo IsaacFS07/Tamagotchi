@@ -8,10 +8,17 @@ public class Main {
     public static void main(String[] args) {
 
     do{
-            res=menuPrincipal();}
+            res=menuPrincipal();
 
+            switch (res){
+
+                case 1: mostrarEstado();
+                break;
+            }
+    }
     while( res != 0 );
     }
+
 
     private static int menuPrincipal(){
 
@@ -58,6 +65,5 @@ public class Main {
                                  "/|x|\\                     \n" +
                                  " | |                       \n");
         }
-
     }
 }
