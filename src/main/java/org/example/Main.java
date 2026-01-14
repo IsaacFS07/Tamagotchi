@@ -80,7 +80,7 @@ public class Main {
             System.out.print("No tengo hambre");
         }
         else if (saciedad<10){
-            saciedad=Math.min(saciedad+3, 10) ;
+            saciedad=Math.min(saciedad+2, 10) ;
             diversion=diversion-1;
             mostrarEstado();
         }
@@ -90,7 +90,7 @@ public class Main {
     private static void accionJugar(){
 
         if (diversion<10){
-            diversion=Math.min(diversion+3, 10);
+            diversion=Math.min(diversion+2, 10);
             saciedad=saciedad-1;
             energia=energia-1;
             mostrarEstado();
@@ -100,7 +100,7 @@ public class Main {
     private static void accionDormir(){
 
         if (energia<10){
-            energia=Math.min(energia+3, 10);
+            energia=Math.min(energia+2, 10);
             saciedad=saciedad-3;
             diversion=diversion-2;
             mostrarEstado();
