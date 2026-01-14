@@ -3,7 +3,7 @@ package org.example;
 import java.util.Scanner;
 
 public class Main {
-    static int res, saciedad=6, energia=6, diversion=6;
+    static int res, saciedad=6, energia=6, diversion=6, limpieza=6;
     static Scanner leer=new Scanner(System.in);
     public static void main(String[] args) {
 
@@ -20,6 +20,8 @@ public class Main {
                 break;
                 case 4: accionDormir();
                 break;
+                case 5: accionLimpiar();
+                break;
             }
     }
     while( res != 0 );
@@ -33,13 +35,14 @@ public class Main {
                             "2. Comer \n" +
                             "3. Jugar \n" +
                             "4. Dormir \n" +
+                             "5. Limpiar \n" +
                             "---------- \n" +
                             "0. Salir \n" +
                             "Seleccione una opcion del menu:");
 
               res=leer.nextInt();}
 
-        while (res < 0 || res > 4);
+        while (res < 0 || res > 5);
         return res;
         }
 
@@ -73,6 +76,17 @@ public class Main {
         }
     }
 
+    private static void accionLimpiar(){
+
+        if (limpieza==10){
+            System.out.print("Estoy super limpio!");
+        }
+        else if (limpieza<10){
+            limpieza=Math.min(limpieza+5, 10) ;
+            diversion=diversion-1;
+            mostrarEstado();
+        }
+    }
 
     private static void accionComer(){
 
